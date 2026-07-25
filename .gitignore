@@ -13,3 +13,11 @@ Thumbs.db
 .vault_pass
 # Encrypted vault files learners create from vault.yml.example
 inventory/**/group_vars/**/vault.yml
+# Hosts created with ./lab add-host: a compose drop-in plus one file per
+# inventory. They belong to your estate, not to the repo, so adding a host
+# should never leave your clone dirty. The repo's own inventories stay tracked.
+compose.hosts/*.yml
+inventory/lab/*.yml
+inventory/local/*.yml
+!inventory/lab/hosts.yml
+!inventory/local/hosts.yml
