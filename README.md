@@ -5,8 +5,8 @@
 This repo provides a small Docker based server estate for learning and testing Ansible commands, inventories and playbooks without renting servers or building virtual machines.
 
 Guides, the quick start and the Practical Ansible article series live at
-[lab.cloudsprocket.org](https://lab.cloudsprocket.org). The lab is free and
-open source under the [MIT licence](LICENSE).
+[labs.cloudsprocket.org/ansible](https://labs.cloudsprocket.org/ansible/). The lab
+is free and open source under the [MIT licence](LICENSE).
 
 ## Zero-Install: GitHub Codespaces
 
